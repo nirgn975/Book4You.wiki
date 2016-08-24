@@ -3,11 +3,11 @@
 Book4You is a university project for [#20503 - Workshop: Advanced Programming with Java](http://www-e.openu.ac.il/courses/20503.htm) course at the Open University of Israel.
 
 **The project was built by:**
-  * Nir Galon
-  * Ishay Rabi
+  * [Nir Galon](http://nirgn.com)
+  * [Ishay Rabi](https://www.linkedin.com/in/ishay-rabi-b098b0104)
 
 **The desgin was made by:**
-  * Yotam Emergy
+  * [Yotam Emergy](http://ydesign.webflow.io/)
 
 **The project was built with:**
   * Angular2
