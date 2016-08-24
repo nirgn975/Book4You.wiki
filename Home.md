@@ -1,4 +1,4 @@
-# Welcome to the Book4You wiki!
+## Welcome to the Book4You wiki!
 
 Book4You is a university project for [#20503 - Workshop: Advanced Programming with Java](http://www-e.openu.ac.il/courses/20503.htm) course at the Open University of Israel.
 
