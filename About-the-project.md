@@ -1,1 +1,1 @@
-![Table entities](http://imgur.com/OKC8Anz)
+![Table entities](http://i.imgur.com/OKC8Anz.png)
