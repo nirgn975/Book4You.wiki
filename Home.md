@@ -18,7 +18,7 @@ Book4You is a university project for [#20503 - Workshop: Advanced Programming wi
 
 
 ### Table of Contents:
-  1. [About the project](/About-the-project)
+  1. [About the project](/nirgn975/Book4You/wiki/About-the-project)
     * What do you get and how does it look
   2. Directory structure
     * server
