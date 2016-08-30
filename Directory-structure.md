@@ -1,4 +1,4 @@
-# Server:
+# Server
   * `src/main/java/com/book4you/` - The project.
     * Entites: `Book`, `Category`, `User`, `Cart`, `Order`.
     * Core:
