@@ -12,8 +12,17 @@
   * `src/test/java/com/book4you/` - The tests.
 
 # Client
-  * `Cart` component handle the cart view, service, and model.
-  * `Content` component is the main component that contains the `Books` and `Categories` components, services, and models.
-  * `shared` directory contains the `Nav` component and the `authentication` service that handle the all the auth from the server.
-  * `Wishlist` component
+  * `Cart` component contains the cart view, controller, service, and model.
+  * `Content` component is the main component of the  app. It handle the routes and contains:
+    * `add-content` component handle the routes for `addContent` and contains:
+      * `add-book` component contains the view and controller for adding books.
+      * `add-category` component contains the view and controller for adding categories.
+      * `delete-category` component contains the view and controller for deleting categories.
+      * `shared` component contains a `utils` class for helper functions.
+    * `book-list` component contains the view and controller that use `book` component to show a list of books. The `book` component handle the view and controller of each and every book.
+    * `categories` component handle the view and controller to show a list of `categories`. And contains:
+      * `category-header` component handling the view and controller for the adding content stip.
+    * `shared` directory contains the `book` and `category` `model`s and `service`s.
+  * `shared` directory contains the `Nav` component and the `authentication` service that handle all the auth from the server.
+  * `Wishlist` component contains the wishlist view, service, and model.
 
