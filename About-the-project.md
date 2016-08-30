@@ -6,6 +6,6 @@ The user can buy only copy of the book at a time (even if there is more in the i
 An admin user can add and delete `categories` and `books`.
 
 
-Entities Diagram:
+**Entities Diagram:**
 
 ![Table entities](http://i.imgur.com/OKC8Anz.png)
