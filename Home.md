@@ -20,9 +20,9 @@ Book4You is a university project for [#20503 - Workshop: Advanced Programming wi
 ### Table of Contents:
   1. [About the project](/nirgn975/Book4You/wiki/About-the-project)
     * What do you get and how does it look
-  2. Directory structure
+  2. [Directory structure](/nirgn975/Book4You/wiki/Directory-structure)
     * server
     * client
-  3. Tests
+  3. [Tests](/nirgn975/Book4You/wiki/Tests)
     * Unit tests (Backend)
     * Behavior-driven development (Frontend)
