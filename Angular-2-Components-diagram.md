@@ -1,0 +1,1 @@
+![Components diagram](http://i.imgur.com/PIXgM4f.png)
