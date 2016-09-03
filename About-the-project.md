@@ -8,4 +8,4 @@ An admin user can add and delete `categories` and `books`.
 
 **Entities Diagram:**
 
-![Table entities](http://i.imgur.com/OKC8Anz.png)
+![Table entities](http://i.imgur.com/lFsM2Ch.png)
